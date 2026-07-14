@@ -1,0 +1,60 @@
+@font-face {
+  font-family: "Yekan";
+  src: url("./assets/fonts/IRANYekanX-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --color-primary-red: #FF5F37;
+  --color-secondary-red: #FFE2DB;
+  --color-primary-yellow: #FFAF37;
+  --color-secondary-yellow: #FFEFD6;
+  --color-primary-green: #11A483;
+  --color-secondary-green: #C3FFF1;
+  --color-primary-blue: #007BFF;
+  --color-primary-light: #2C7EF8;
+  --color-primary-hover-light: #075CD9;
+  --color-on-primary-light: #FFFFFF;
+  --color-border-on-primary-light: #EBEDEF;
+  --color-background-light: #FFFFFF;
+  --color-border-background-light: #EBEDEF;
+  --color-on-background-light: #191C1E;
+  --color-surface-light: #FFFFFF;
+  --color-border-surface-light: #EBEDEF;
+  --color-indifferent-1: #000000;
+  --color-indifferent-2: #323233;
+  --color-indifferent-3: #646466;
+  --color-indifferent-4: #7D7D7F;
+  --color-indifferent-5: #AFAEB2;
+  --color-indifferent-6: #C8C7CB;
+  --color-indifferent-7: #E1E0E5;
+  --color-indifferent-8: #E1E0E5;
+  --color-indifferent-9: #F5F6F8;
+  --color-indifferent-10: #FEFEFE;
+  --color-indifferent-11: #FFFFFF;
+  --color-error: #E63946;
+  --color-success: #90F677;
+  --color-primary-dark: #3A86F8;
+  --color-primary-hover-dark: #6BA4FA;
+  --color-on-primary-dark: #FFFFFF;
+  --color-border-on-primary-dark: #EBEDEF;
+  --color-background-dark: #040810;
+  --color-on-background-dark: #E6E9EF;
+  --color-surface-dark: #E6E9EF;
+  --color-dark-indifferent-1: #FFFFFF;
+  --color-dark-indifferent-2: #323233;
+  --color-dark-indifferent-3: #646466;
+  --color-dark-indifferent-4: #7D7D7F;
+  --color-dark-indifferent-5: #AFAEB2;
+  --color-dark-indifferent-6: #C8C7CB;
+  --color-dark-indifferent-7: #E1E0E5;
+  --color-dark-indifferent-8: #E1E0E5;
+  --color-dark-indifferent-9: #F5F6F8;
+  --color-dark-indifferent-10: #FEFEFE;
+  --color-dark-indifferent-11: #FFFFFF;
+}
+
+* {
+  font-family: "Yekan" , sans-serif;
+}
